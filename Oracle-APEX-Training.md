@@ -1,0 +1,3 @@
+Oracle APEX famous as the future development tool and it seems to be the easiest development tool for DBA with little or no development knowledge on web app development. It is being used as the most sophisticated tool to develop enterprise level web apps. As like other tools and languages developed by Oracle APEX is of no cost and supported with all features of Oracle database. Now let’s look at the 3 consolidated features of  to consider it as the preferred tool to develop and deploy investment in Oracle app development. 
+      Be a professional in Oracle APEX by giving a call on +1 650 585 2312 Oracle APEX Training at S & M consultant for fresher’s and experienced according to their requirement. Subscribe for a demo today at http://smconsultant.com/
+
